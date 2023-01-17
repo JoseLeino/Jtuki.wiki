@@ -35,6 +35,6 @@ System type | 64-bit operating system, x64-based processor
 ### Asennetut roolit
 Kone on metsän ensimmäinen kontrolleri. Siinä on seuraavat roolit
 
-Active Directory Domain Services
-Domain Name Services
+1.Active Directory Domain Services
+2.Domain Name Services
 ADDS:n asetukset ovat seuraavat:
