@@ -33,3 +33,8 @@ Product ID | 00454-10000-00001-AA205
 System type | 64-bit operating system, x64-based processor
 
 ### Asennetut roolit
+Kone on metsän ensimmäinen kontrolleri. Siinä on seuraavat roolit
+
+Active Directory Domain Services
+Domain Name Services
+ADDS:n asetukset ovat seuraavat:
