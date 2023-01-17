@@ -39,9 +39,9 @@ Kone on metsän ensimmäinen kontrolleri. Siinä on seuraavat roolit
 
 2.Domain Name Services
 
-ADDS:n asetukset ovat seuraavat:#
+ADDS:n asetukset ovat seuraavat:
 
-# 
+#
 # Windows PowerShell script for AD DS Deployment
 # 
 Import-Module ADDSDeployment
