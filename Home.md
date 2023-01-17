@@ -45,20 +45,25 @@ ADDS:n asetukset ovat seuraavat:'
 #
 # Windows PowerShell script for AD DS Deployment
 # 
+
+#
+# Windows PowerShell script for AD DS Deployment
+#
+
 Import-Module ADDSDeployment
 Install-ADDSForest `
 -CreateDnsDelegation:$false `
 -DatabasePath "C:\Windows\NTDS" `
 -DomainMode "WinThreshold" `
 -DomainName "systemmaintenance.intra" `
--DomainNetbiosName "SYSTEMMAINTENAN" ```
+-DomainNetbiosName "SYSTEMMAINTENAN" `
 -ForestMode "WinThreshold" `
 -InstallDns:$true `
 -LogPath "C:\Windows\NTDS" `
 -NoRebootOnCompletion:$false `
 -SysvolPath "C:\Windows\SYSVOL" `
--Force:$true 
-' 
+-Force:$true
+
 
 AD-asennus luo myös DNS-palvelimen siihen lisätään forwarder-astukset luokan DNS-palvelimiin
 
