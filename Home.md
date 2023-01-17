@@ -36,5 +36,25 @@ System type | 64-bit operating system, x64-based processor
 Kone on metsän ensimmäinen kontrolleri. Siinä on seuraavat roolit
 
 1.Active Directory Domain Services
+
 2.Domain Name Services
-ADDS:n asetukset ovat seuraavat:
+
+ADDS:n asetukset ovat seuraavat:#
+# Windows PowerShell script for AD DS Deployment
+#
+
+Import-Module ADDSDeployment
+Install-ADDSForest `
+-CreateDnsDelegation:$false `
+-DatabasePath "C:\Windows\NTDS" `
+-DomainMode "WinThreshold" `
+-DomainName "systemmaintenance.intra" `
+-DomainNetbiosName "SYSTEMMAINTENAN" `
+-ForestMode "WinThreshold" `
+-InstallDns:$true `
+-LogPath "C:\Windows\NTDS" `
+-NoRebootOnCompletion:$false `
+-SysvolPath "C:\Windows\SYSVOL" `
+-Force:$true
+
+
