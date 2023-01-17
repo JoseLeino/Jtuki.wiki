@@ -41,8 +41,9 @@ Kone on metsän ensimmäinen kontrolleri. Siinä on seuraavat roolit
 
 ADDS:n asetukset ovat seuraavat:#
 
-`` Windows PowerShell script for AD DS Deployment
-
+# 
+# Windows PowerShell script for AD DS Deployment
+# 
 Import-Module ADDSDeployment
 Install-ADDSForest `
 -CreateDnsDelegation:$false `
@@ -56,5 +57,6 @@ Install-ADDSForest `
 -NoRebootOnCompletion:$false `
 -SysvolPath "C:\Windows\SYSVOL" `
 -Force:$true
+
 
 
