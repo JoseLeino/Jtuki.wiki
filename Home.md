@@ -41,11 +41,7 @@ Kone on metsän ensimmäinen kontrolleri. Siinä on seuraavat roolit
 
 ADDS:n asetukset ovat seuraavat:' 
 '
-
-#
-# Windows PowerShell script for AD DS Deployment
-# 
-
+```powershell
 #
 # Windows PowerShell script for AD DS Deployment
 #
@@ -64,6 +60,7 @@ Install-ADDSForest `
 -SysvolPath "C:\Windows\SYSVOL" `
 -Force:$true
 
+```
 
 AD-asennus luo myös DNS-palvelimen siihen lisätään forwarder-astukset luokan DNS-palvelimiin
 
