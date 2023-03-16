@@ -19,7 +19,7 @@ upstream| välityspalvelinlohko, jonka sisään määritellään taustapalvelime
 proxy_pass| uudelleenohjauskomento välityspalvelinlohkoon
 
 Seuraavassa esimerkissä on määritelty taustajärjestelmiksi kaksi palvelinta joiden geo-hakemistosta löytyvät Rasekon 3D-karttatiedot:
-``user www-data;
+```user www-data;
 worker_processes auto;
 pid /run/nginx.pid;
 include /etc/nginx/modules-enabled/*.conf;
