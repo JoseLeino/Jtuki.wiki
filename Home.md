@@ -39,8 +39,8 @@ Kone on metsän ensimmäinen kontrolleri. Siinä on seuraavat roolit
 
 2.Domain Name Services
 
-ADDS:n asetukset ovat seuraavat:' 
-'
+ADDS:n asetukset ovat seuraavat:
+
 ```powershell
 #
 # Windows PowerShell script for AD DS Deployment
@@ -95,7 +95,7 @@ Palvelimeen sallitaan liikenne kaikista verkon ``192.168.192.0/24`` osoitteista.
 Yhteyksien sallimiseksi ``pg_hba.conf`` tiedostoon lisättiin sääntö:
 
 
-``#Allow connections from local area network
+```#Allow connections from local area network
 host	all		all		192.168.192.0/24	scram-sha-256``
 
 
