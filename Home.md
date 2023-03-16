@@ -64,4 +64,4 @@ Install-ADDSForest `
 
 AD-asennus luo myös DNS-palvelimen siihen lisätään forwarder-astukset luokan DNS-palvelimiin
 
-
+## PostgreSQL-tietokantapalvelin
