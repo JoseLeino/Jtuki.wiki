@@ -75,10 +75,17 @@ Kuormituksen tasausta varten luotiin 2 kpl Apache 2 -webpalvelimia. Ensimmäises
 |Palvelin|Hakemisto tai tiedosto|Polku
 |--|--|--|
 www1|www root|var/www/html|
-www1|
-www1|
-www1|
-www2|
-www2|
-www2|
-www2|
+www1|geo-hakemisto|var/www/html/geo
+www1|apache2.conf|/etc/apache2/apache2.conf
+www1|port.conf|/etc/apache2/port.conf
+www2|www root|var/www/html
+www2|geo-hakemisto|var/www/html/geo
+www2|apache2.conf|/etc/apache2/apache2.conf
+www2|port.conf |/etc/apache2/port.conf
+Molemmat palvelimet käyttävät http-porttina 8080-porttia. Salatun liikenteen https (443) portit on otettu pois käytöstä, koska taustapalvelun liikenteen salaaminen lisää latausviivetta. Tarvittaessa NGINX-palvelimelle voi asentaa varmenteen ja ottaa salauksen käyttöön. Sivustojen ylläpitäjää varten koneisiin asennettiin Webmin-sovellus, joka kuuntelee TCP-porttia 10000.
+
+Linux Mint 21 -versio vaatii paketin asentamisen lataamalla asennustiedoston erikseen osoitteesta: https://sourceforge.net/projects/webadmin/files/webmin/2.013/webmin_2.013_all.deb/download?use_mirror=nav
+
+Latauksen jälkeen se asennetaan komennolla ``sudo apt-get install ./webmin_2.013_all.deb``
+
+Debian koneeseen webmin asennetaan ``root``-käyttäjänä seuraavasti:
