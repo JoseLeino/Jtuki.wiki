@@ -98,6 +98,7 @@ sh setup-repos.sh
 apt-get install webmin ``
 
 
+
 ## Tomcat
 Java-pohjaisia web-sovelluksia varten järjestelmään kuuluu **Tomcat**-palvelin. Se asennetaan suraavan ohjeen mukaisesti https://www.linuxtuto.com/how-to-install-tomcat-10-on-debian-11/. Ohjeessa asennetaan versio, jota ei enää ole saatavilla, **wget**-komento muutetaan muotoon: ``wget https://downloads.apache.org/tomcat/tomcat-10/v10.1.7/bin/apache-tomcat-10.1.7.tar.gz``. Vastaavasti paketin purkukomentoon muutetaan paketin nimi muotoon: apache-tomcat-10.1.7.tar.gz.
 
