@@ -92,10 +92,10 @@ Latauksen jälkeen se asennetaan komennolla ``sudo apt-get install ./webmin_2.01
 
 Debian koneeseen webmin asennetaan ``root``-käyttäjänä seuraavasti:
 
-```apt-get install curl
+``apt-get install curl
 curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh
 sh setup-repos.sh
-apt-get install webmin ``
+apt-get install webmin 
 
 
 
