@@ -17,3 +17,5 @@ Alias|ohjaus toiseen hakemistoon location määrityksen yhteydessä
 try_files|määritys, minkä nimisiä tiedostoja voidaan käyttää url:n lataamiseen
 upstream| välityspalvelinlohko, jonka sisään määritellään taustapalvelimet (backend servers)
 proxy_pass| uudelleenohjauskomento välityspalvelinlohkoon
+
+Seuraavassa esimerkissä on määritelty taustajärjestelmiksi kaksi palvelinta joiden geo-hakemistosta löytyvät Rasekon 3D-karttatiedot:
