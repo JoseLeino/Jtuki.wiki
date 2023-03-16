@@ -77,7 +77,7 @@ linuxtesti|192.168.192.60
 Postgresql|192.168.192.50
 
 ## PostgreSQL-tietokantapalvelin
-ADMINWS-koneeseen on asennettu PostgreSQL 15 EDB-jakeluna. Palvelimeen tehtiin seuraavat asetukset:
+**ADMINWS**-koneeseen on asennettu PostgreSQL 15 **EDB**-jakeluna. Palvelimeen tehtiin seuraavat asetukset:
 
 * Datahakemisto C:\Program Files\PostgreSQL\15\data
 * Windows-palvelutunnus postgres
@@ -88,11 +88,13 @@ ADMINWS-koneeseen on asennettu PostgreSQL 15 EDB-jakeluna. Palvelimeen tehtiin s
 * PGagentti
 * PostGIS-laajennus
 * Ajurit: JDBC, ODBC 64 b sekä .net
-* Palvelua varten DNS-palvelimelle luotiin aliastietue 'postgresql.sysmaintenance.intra'.
+* Palvelua varten DNS-palvelimelle luotiin aliastietue ``postgresql.sysmaintenance.intra``.
 
-Palvelimeen sallitaan liikenne kaikista verkon 192.168.192.0/24 osoitteista. Windows-palomuuriin on tehty sääntö, joka sallii liikenteen TCP-porttiin 5432 kaikista IP-osoitteista.
+Palvelimeen sallitaan liikenne kaikista verkon ``192.168.192.0/24`` osoitteista. Windows-palomuuriin on tehty sääntö, joka sallii liikenteen TCP-porttiin 5432 kaikista IP-osoitteista.
 
-Yhteyksien sallimiseksi pg_hba.conf tiedostoon lisättiin sääntö:
+Yhteyksien sallimiseksi ``pg_hba.conf`` tiedostoon lisättiin sääntö:
+`# Allow connections from local area network
+host	all		all		192.168.192.0/24	scram-sha-256`
 
 
 
