@@ -65,3 +65,22 @@ Install-ADDSForest `
 AD-asennus luo myös DNS-palvelimen siihen lisätään forwarder-astukset luokan DNS-palvelimiin
 
 ## PostgreSQL-tietokantapalvelin
+ADMINWS-koneeseen on asennettu PostgreSQL 15 EDB-jakeluna. Palvelimeen tehtiin seuraavat asetukset:
+
+Datahakemisto C:\Program Files\PostgreSQL\15\data
+Windows-palvelutunnus postgres
+Pääkäyttäjä postgres
+Salasana Q2werty
+TCP-portti 5432
+PGBouncher-portti 6432
+PGagentti
+PostGIS-laajennus
+Ajurit: JDBC, ODBC 64 b sekä .net
+Palvelua varten DNS-palvelimelle luotiin aliastietue postgresql.sysmaintenance.intra.
+
+Palvelimeen sallitaan liikenne kaikista verkon 192.168.192.0/24 osoitteista. Windows-palomuuriin on tehty sääntö, joka sallii liikenteen TCP-porttiin 5432 kaikista IP-osoitteista.
+
+Yhteyksien sallimiseksi pg_hba.conf tiedostoon lisättiin sääntö:
+
+
+
