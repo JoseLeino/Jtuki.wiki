@@ -9,3 +9,4 @@ Organisaation ulkopuolelle näkyväksi web-palvelimeksi määritellään NGINX-p
 Palvelimen asetusten osalta tärkein tiedosto on nginx.conf. Se määrittelee palvelimen käyttämät hakemistot ja tiedostotyypit sekä käytössä olevat osoitteet ja porttinumerot. Tiedostossa on joukko määreitä (directive), joilla palvelimen toimintaa ohjataan. Seuraavassa taulukossa tärkeimmät määreet:
 |Määre| Käyttötarkoitus |
 |-|--|
+include | kirjaston tai tiedoston lataus osaksi konfiguraatiota, esim. include mime.types lataa määrityksen erilaisista tunnistettavista tiedostotyypeistä
