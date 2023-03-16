@@ -8,7 +8,7 @@ Palvelimet on toteutettu virtualisoituna VMWare-alustalle. Sen rakenne on seuraa
 
 ## JTAD1 
 
-Järjestelmän ensimmäinen hakemistopalvelin on nimeltään jtad1.sysmaintenance.intra ja sillä on kiinteä ip-osoite ´192.168.196.10´.
+Järjestelmän ensimmäinen hakemistopalvelin on nimeltään jtad1.sysmaintenance.intra ja sillä on kiinteä ip-osoite ``192.168.196.10``.
 
 Laiteasetukset ilmenevät seuraavasta taulukosta:
 
