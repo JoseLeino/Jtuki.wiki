@@ -12,3 +12,8 @@ Palvelimen asetusten osalta tärkein tiedosto on nginx.conf. Se määrittelee pa
 include | kirjaston tai tiedoston lataus osaksi konfiguraatiota, esim. ``include mime.types`` lataa määrityksen erilaisista tunnistettavista tiedostotyypeistä
 Listen | Kuuntelevan portin määritys, esim. ``listen 80```
 Root| hakemisto, joka toimii sivuston juurihakemistona, esim. ``root /var/sysmaintenance`` määrittelee hakemiston, jonka alle sivut on tallennettu
+location| url-määritys, esim. ``location /services`` määrittelee, mihin hakemistoon http-kysely ohjataan. Staattisessa palvelimessa tämä yleensä yhdistetään root-hakemistoon.
+Alias|ohjaus toiseen hakemistoon location määrityksen yhteydessä
+try_files|määritys, minkä nimisiä tiedostoja voidaan käyttää url:n lataamiseen
+upstream| välityspalvelinlohko, jonka sisään määritellään taustapalvelimet (backend servers)
+proxy_pass| uudelleenohjauskomento välityspalvelinlohkoon
